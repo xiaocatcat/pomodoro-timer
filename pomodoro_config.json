@@ -1,0 +1,12 @@
+{
+  "work_time": 25,
+  "short_break": 5,
+  "long_break": 15,
+  "long_break_interval": 4,
+  "always_on_top": false,
+  "theme": "dark",
+  "sound_enabled": true,
+  "white_noise_auto": true,
+  "white_noise_volume": 32,
+  "white_noise_type": "雨声"
+}
